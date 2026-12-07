@@ -1,112 +1,389 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic website of Hojune Lee, an undergraduate student in Mathematical Sciences at Seoul National University.">
+
     <title>Hojune Lee</title>
+
+    <!-- MathJax for mathematical notation -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']]
+            }
+        };
+    </script>
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+    </script>
+
     <style>
         body {
             max-width: 800px;
             margin: 40px auto;
+            padding: 0 24px;
             font-family: Georgia, "Times New Roman", serif;
-            line-height: 1.6;
+            font-size: 16px;
+            line-height: 1.65;
             color: #111;
+            background-color: #fff;
         }
+
         h1 {
-            margin-bottom: 5px;
+            font-size: 36px;
+            margin-bottom: 10px;
         }
+
         h2 {
-            margin-top: 30px;
+            font-size: 23px;
+            font-weight: normal;
+            margin-top: 32px;
+            margin-bottom: 12px;
             border-bottom: 1px solid #ccc;
-            padding-bottom: 3px;
+            padding-bottom: 4px;
         }
+
+        p {
+            margin: 12px 0;
+        }
+
         a {
             color: #0645ad;
             text-decoration: none;
+            overflow-wrap: anywhere;
         }
+
         a:hover {
             text-decoration: underline;
         }
-        li em {
-            display: block;
-            margin-left: 1.5em;
+
+        ul {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        .entry {
+            margin-bottom: 14px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 20px;
+        }
+
+        .date {
             font-size: 0.9em;
-            color: #666;
+            font-style: italic;
+            color: #555;
+            white-space: nowrap;
+        }
+
+        .detail {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        .research-list li {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            border-top: 1px solid #ccc;
+            margin-top: 40px;
+            padding-top: 12px;
+            font-size: 0.85em;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                margin: 24px auto;
+                padding: 0 18px;
+                font-size: 15px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            .entry-header {
+                display: block;
+            }
+
+            .date {
+                display: block;
+                white-space: normal;
+            }
         }
     </style>
 </head>
+
 <body>
 
-<h1>Hojune Lee</h1>
+<header>
 
-<p>
-Hello! My name is <b>Hojune Lee</b>. I am an undergraduate student in the
-Department of Mathematical Sciences at Seoul National University.
-</p>
+    <h1>Hojune Lee</h1>
 
-<p>
-Here is my <a href="CV_261207.pdf" download>Curriculum Vitae</a>.
-</p>
+    <p>
+        Hello! My name is <strong>Hojune Lee</strong>.
+        I am an undergraduate student in the Department of
+        Mathematical Sciences at Seoul National University.
+    </p>
 
-<p>
-Email:
-<a href="mailto:hohoshinylake@gmail.com">hohoshinylake@gmail.com</a>,
-<a href="mailto:hohoshinylake@snu.ac.kr">hohoshinylake@snu.ac.kr</a>
-</p>
+    <p>
+        Here is my
+        <a href="CV_261207.pdf" target="_blank" rel="noopener">
+            Curriculum Vitae (PDF)
+        </a>.
+    </p>
 
-<h2>Research Interests</h2>
-<p>
-Algebraic Number Theory, Class Field Theory
-</p>
+    <p>
+        Email:
+        <a href="mailto:hohoshinylake@gmail.com">
+            hohoshinylake@gmail.com
+        </a>,
+        <a href="mailto:hohoshinylake@snu.ac.kr">
+            hohoshinylake@snu.ac.kr
+        </a>
+    </p>
 
-<h2>Publications</h2>
-<ul>
-    <li>
-        Hojune Lee,
-        <i>On the Structure of Odd Composites with Large Strong–Liar Proportion in the Miller–Rabin Test</i>,
-        submitted to <i>Acta Arithmetica</i>.
-    </li>
-</ul>
+</header>
 
-<h2>Education</h2>
-<ul>
-    <li>
-        <b>Seoul National University</b>, B.S. in Mathematical Sciences<br>
-        Mar 2023 – Present<br>
-        GPA: 4.22/4.3
-    </li>
-    <li>
-        <b>Seoul Science High School</b><br>
-        Mar 2020 – Feb 2023
-    </li>
-</ul>
 
-<h2>Honors and Awards</h2>
-<ul>
-    <li>Presidential Science Scholarship, Korea Student Aid Foundation (Mar 2023 – Present)</li>
-    <li>Gold Prize, Korea Undergraduates Mathematics Competition (Dec 2024)</li>
-    <li>
-        Creative Talent Award, Seoul Science High School (Feb 2023)<br>
-        <em>1st in Research Achievement among Graduates</em>
-    </li>
-</ul>
+<!-- Education -->
 
-<h2>Selected Activities</h2>
-<ul>
-    <li>
-        2nd place, Renju Youth World Championship (U–25, Nov 2024)<br>
-        <em>Renju: modified m,n,k–game</em><br>
-        <a href="renju.html">Click here to view my Renju Career</a>
-    </li>
-</ul>
+<section>
 
-<h2>Military Service</h2>
-<ul>
-    <li>
-        Republic of Korea Air Force<br>
-        Meteorological Observing and Forecasting Specialist<br>
-        Apr 2025 – Jan 2027
-    </li>
-</ul>
+    <h2>Education</h2>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Seoul National University</strong>
+            <span class="date">Mar 2023 – Present</span>
+        </div>
+
+        <div>B.S. in Mathematical Sciences (in progress)</div>
+
+        <div>GPA: 4.22/4.3</div>
+
+        <div class="detail">
+            <em>
+                On leave for mandatory military service,
+                Spring 2025 – Fall 2026
+            </em>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Seoul Science High School</strong>
+            <span class="date">Mar 2020 – Feb 2023</span>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Research Interests -->
+
+<section>
+
+    <h2>Research Interests</h2>
+
+    <p>
+        Number theory, particularly computational number theory
+        and primality testing.
+    </p>
+
+</section>
+
+
+<!-- Research Experience -->
+
+<section>
+
+    <h2>Research Experience</h2>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Independent Research in Number Theory</strong>
+            <span class="date">2020 – Present</span>
+        </div>
+    </div>
+
+    <ul class="research-list">
+
+        <li>
+            Extended the known structural classification of
+            composite integers with a proportion of strong liar
+            bases exceeding \(1/8\) to the thresholds \(1/10\)
+            and \(1/12\).
+            This work earned several research awards.
+        </li>
+
+        <li>
+            During mandatory military service, generalized the
+            structural classification to arbitrary thresholds
+            and improved the known upper bound for the number
+            of composite integers up to \(x\) with a proportion
+            of strong liar bases exceeding \(1/16\), from
+            \(O(x^{3/4})\) to \(O(x^{2/3}\log x)\).
+        </li>
+
+    </ul>
+
+</section>
+
+
+<!-- Manuscripts -->
+
+<section>
+
+    <h2>Manuscripts</h2>
+
+    <p>
+        Hojune Lee.
+        “Structure and Density of Strong Pseudoprimes to
+        a Large Proportion of Bases.”
+        Under review at the
+        <em>International Journal of Number Theory</em>.
+    </p>
+
+</section>
+
+
+<!-- Honors and Academic Achievements -->
+
+<section>
+
+    <h2>Honors and Academic Achievements</h2>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                Presidential Science Scholarship,
+                Korea Student Aid Foundation
+            </strong>
+            <span class="date">Mar 2023 – Present</span>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                Gold Prize, Korean Undergraduate Mathematics Competition
+            </strong>
+            <span class="date">Dec 2024</span>
+        </div>
+
+        <div class="detail">
+            Awarded to the top 5% of participants.
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                GRE Mathematics Subject Test:
+                970/990 (95th percentile)
+            </strong>
+            <span class="date">Nov 2026</span>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Dean's List, Seoul National University</strong>
+            <span class="date">Fall 2023, Spring 2024</span>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Bronze Prize, 28th Samsung Humantech Paper Award</strong>
+            <span class="date">Feb 2022</span>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                Best Graduation Thesis Award,
+                Seoul Science High School
+            </strong>
+            <span class="date">Aug 2022</span>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                Creative Talent Award, Seoul Science High School
+            </strong>
+            <span class="date">Feb 2023</span>
+        </div>
+
+        <div class="detail">
+            Ranked first in research achievement among 129 graduates.
+        </div>
+    </div>
+
+</section>
+
+
+<!-- Selected Activities -->
+
+<section>
+
+    <h2>Selected Activities</h2>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>
+                Runner-up, Renju Youth World Championship (U-25)
+            </strong>
+            <span class="date">Nov 2024</span>
+        </div>
+
+        <div class="detail">
+            Renju is a competitive five-in-a-row board game.
+        </div>
+
+        <div>
+            <a href="renju.html">More about my Renju career</a>
+        </div>
+    </div>
+
+    <div class="entry">
+        <div class="entry-header">
+            <strong>Republic of Korea Air Force</strong>
+            <span class="date">Apr 2025 – Jan 2027</span>
+        </div>
+
+        <div class="detail">
+            Meteorological observation and forecasting,
+            Baengnyeong Island.
+        </div>
+    </div>
+
+</section>
+
+
+<footer>
+    Last updated: December 7, 2026.
+</footer>
 
 </body>
 </html>
